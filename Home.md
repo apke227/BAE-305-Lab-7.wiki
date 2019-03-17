@@ -24,6 +24,11 @@ Assembly consisted of powering on the SensorTag Redbot built during Lab 2. No ot
 
 ![](https://github.com/apke227/BAE-305-Lab-7/blob/master/Lab%207%20Picture%201.png)
 
+![](https://github.com/apke227/BAE-305-Lab-7/blob/master/Lab%207%20Picture%202.png)
+
+![](https://github.com/apke227/BAE-305-Lab-7/blob/master/Lab%207%20Picture%203.png)
+
+![](https://github.com/apke227/BAE-305-Lab-7/blob/master/Lab%207%20Picture%204.png)
 
 ### Test Results
 
