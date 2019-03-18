@@ -50,13 +50,12 @@ The final else if loop is defined for the case that both the left and right line
 
 The result of uploading the previously defined code to the Redbot and executing it was the robot successfully following the black tape through four iterations. 
 
-* Insert Video Link here*
+[![](http://img.youtube.com/vi/yWhZcdihp4M/0.jpg)](http://www.youtube.com/watch?v=yWhZcdihp4M "Robot Line Follower")
 
 ### Discussion
 
 Overall, the program successfully fulfilled the objective of the lab. The problem solving method implemented in this lab was to use both line sensor readings simultaneously, rather than only using one sensor, to determine the position of the Redbot and take appropriate action based on that position. 
 
 Some difficulties encountered during the performance of this lab were threshold readings,  maintaining a constant voltage output from the batteries, as well as getting the Redbot to turn. Because the life of the batteries drained with each run of the Redbot, it was difficult to determine a constant value for threshold readings as they varied with battery life. Because the above code did not set motor speed as a function of voltage readings from the sensor, and was simply a predetermined constant value, this made the time based turning command difficult to execute towards the end of the battery life.  
-
 
 
